@@ -4,36 +4,62 @@ PRODID:-//Headwear Calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALDESC:Industry events and product launch dates for AI glasses and X
- R headwear. Last refreshed 2026-11-10. Status tags: Confirmed, Expected, R
+ R headwear. Last refreshed 2026-12-01. Status tags: Confirmed, Expected, R
  umoured, TBA.
 X-WR-CALNAME:Headwear events & launches
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-SUMMARY:[Expected] Samsung/Google Android XR glasses preorders open
+SUMMARY:[Confirmed] Samsung/Google Android XR glasses preorders opened
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-DTSTAMP:20261110T114926Z
+DTSTAMP:20261201T094017Z
 UID:samsung-google-intelligent-eyewear-preorders-2026@headwear-calendar
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Launch
-DESCRIPTION:Status: Expected\nType: launch\n\nPreorders for the Samsung an
- d Google Android XR 'Intelligent Eyewear' (designs with Gentle Monster and
-  Warby Parker) reportedly open 12 Nov. The date comes from Warby Parker's 
- co-CEO on its Q3 earnings call and from Gentle Monster's website\; Samsung
-  and Google have not confirmed it. Deliveries have reportedly slipped from
-  November to mid-December. Reports differ on markets: Korean press mention
- s Korea\, the US and other major markets\, while Tech Times (citing NewsBy
- tes and GSMArena) says the first rollout covers only the US and South Kore
- a\, with Europe\, China and Japan excluded. No price announced yet.\n\nSou
- rces:\n- https://the-gadgeteer.com/2026/11/06/samsung-android-xr-glasses-p
- reorders-november-12/\n- https://engadget.com/2309631/googles-eyewear-part
- ners-cant-keep-a-lid-on-its-smart-glasses-plans\n- https://en.sedaily.com/
- finance/2026/11/09/samsungs-first-ai-glasses-open-for-preorder-on-the-12th
- \n- https://www.techtimes.com/articles/329847/20261101/samsung-smart-glass
- es-slip-december-google-keeps-gemini-conversations-18-months.htm\n\nLast c
- hecked: 2026-11-10
-LAST-MODIFIED:20261110T000000Z
+DESCRIPTION:Status: Confirmed\nType: launch\n\nPreorders for the Samsung a
+ nd Google Android XR 'Intelligent Eyewear' opened on 12 Nov in the US and 
+ South Korea through Warby Parker and Gentle Monster. Warby Parker announce
+ d the date in a 12 Nov release\, and TalkAndroid reports that Samsung anno
+ unced release date and pricing the same day\; VR.org says Samsung itself d
+ id not announce the preorder opening. US prices: Warby Parker from $395\, 
+ Gentle Monster $449 to $489 (before prescription lenses). Techloy reports 
+ Gentle Monster models from 650\,000 won in Korea\, which I haven't seen co
+ nfirmed elsewhere. VR.org reports Gentle Monster's first batch sold out in
+  all 16 colourways\, with a second preorder round on 27 Nov (citing a Kore
+ an report I haven't read). General availability is 10 Dec\, listed separat
+ ely.\n\nSources:\n- https://www.talkandroid.com/534903-samsung-intelligent
+ -eyewear-smart-glasses-preorder-price/\n- https://www.techloy.com/samsung-
+ glasses-price-release-date/\n- https://vr.org/articles/samsung-android-xr-
+ glasses-preorders-ship-december-14-gentle-monster-warby-parker-2026\n- htt
+ ps://the-gadgeteer.com/2026/11/06/samsung-android-xr-glasses-preorders-nov
+ ember-12/\n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Confirmed] PICO Space Pro launch event (Beijing\, livestreamed)
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+DTSTAMP:20261201T094017Z
+UID:pico-space-pro-launch-event-2026@headwear-calendar
+SEQUENCE:0
+CATEGORIES:Launch
+DESCRIPTION:Status: Confirmed\nType: launch\n\nByteDance's PICO launch eve
+ nt for the Space Pro (Project Swan) micro-OLED MR headset\, 2:30pm Beijing
+  time on 2 Dec (10:30pm Pacific on 1 Dec\, 6:30am UK on 2 Dec). Per a pinn
+ ed notice on PICO's Chinese community forum (25 Nov)\, as reported by VR.o
+ rg\; a PICO account said features\, content\, price and offers will be ann
+ ounced at the event. A JD.com store listing reportedly says 'on sale Decem
+ ber 2' (seen only via an AR Circle screenshot). PICO's English developer F
+ AQ still says only that it launches globally in 2026\, with no hardware re
+ lease date. A $2\,899 reseller listing was withdrawn and is not a confirme
+ d price.\n\nSources:\n- https://vr.org/pico-space-pro\n\nLast checked: 202
+ 6-12-01
+LAST-MODIFIED:20261201T000000Z
+LOCATION:Beijing (online livestream)
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -42,16 +68,48 @@ BEGIN:VEVENT
 SUMMARY:[Confirmed] UnitedXR Europe 2026
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261110T114926Z
+DTSTAMP:20261201T094017Z
 UID:unitedxr-europe-2026@headwear-calendar
 SEQUENCE:0
 CATEGORIES:Event
 DESCRIPTION:Status: Confirmed\nType: event\n\nCo-produced by AWE and Stere
  opsia\; replaces both AWE EU and Stereopsia Europe.\n\nSources:\n- https:/
  /media-and-learning.eu/subject/ar-vr/xr/unitedxr-europe-2026-7-9-december-
- brussels/\n\nLast checked: 2026-11-09
-LAST-MODIFIED:20261109T000000Z
+ brussels/\n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
 LOCATION:Maison de la Poste\, Brussels
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Confirmed] Samsung/Google Android XR glasses general availability
+  (US\, Korea)
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261201T094017Z
+UID:samsung-google-intelligent-eyewear-availability-2026@headwear-calendar
+SEQUENCE:0
+CATEGORIES:Launch
+DESCRIPTION:Status: Confirmed\nType: launch\n\nGeneral availability of the
+  Samsung/Google 'Intelligent Eyewear' (Warby Parker and Gentle Monster des
+ igns) in the US and South Korea on 10 Dec. Samsung's US release (per TalkA
+ ndroid) gives 10 Dec with hands-on demos at seven Samsung Experience Store
+ s in the US and seven stores in Korea\; Google's launch post (per VR.org) 
+ says they will be available to buy in stores and online that day. Shipping
+  for new preorders runs later: as of 29 Nov\, VR.org found US brand-store 
+ estimates of 14 Dec at the earliest\, with some Gentle Monster colours out
+  to February or late March and Warby Parker's Reid Wide at 18 Jan. Techloy
+ 's 'ships 10 Dec' conflicts with this. No date for other markets. Needs a 
+ Google account from the US or Korea\; compatibility per Samsung covers rec
+ ent Galaxy S/Z phones\, Pixel 7 and later\, and iPhone 13 Pro and later.\n
+ \nSources:\n- https://www.talkandroid.com/534903-samsung-intelligent-eyewe
+ ar-smart-glasses-preorder-price/\n- https://vr.org/articles/samsung-androi
+ d-xr-glasses-preorders-ship-december-14-gentle-monster-warby-parker-2026\n
+ - https://www.techloy.com/samsung-glasses-price-release-date/\n\nLast chec
+ ked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
+LOCATION:US and South Korea
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -60,15 +118,15 @@ BEGIN:VEVENT
 SUMMARY:[Confirmed] CES 2027
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261110T114926Z
+DTSTAMP:20261201T094017Z
 UID:ces-2027@headwear-calendar
 SEQUENCE:0
 CATEGORIES:Event
 DESCRIPTION:Status: Confirmed\nType: event\n\nDates per CTA. Media days be
  fore the show are not listed here.\n\nSources:\n- https://audioxpress.com/
  news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-
- for-audio\n\nLast checked: 2026-11-09
-LAST-MODIFIED:20261109T000000Z
+ for-audio\n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
 LOCATION:Las Vegas (LVCC\, Venetian\, C Space)
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -78,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:[Confirmed] SPIE AR|VR|MR 2027 (at Photonics West)
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270205
-DTSTAMP:20261110T114926Z
+DTSTAMP:20261201T094017Z
 UID:spie-ar-vr-mr-2027@headwear-calendar
 SEQUENCE:0
 CATEGORIES:Event
@@ -87,118 +145,10 @@ DESCRIPTION:Status: Confirmed\nType: event\n\nDates shown are for SPIE Pho
  s within the Photonics West exhibition\, which runs 2 to 4 Feb. Separate A
  R|VR|MR conference session dates not yet published.\n\nSources:\n- https:/
  /via.tt.se/pressmeddelande/4596753/international-optics-and-photonics-comm
- unity-invited-to-spie-photonics-west-2027?lang=en\n\nLast checked: 2026-11
- -09
-LAST-MODIFIED:20261109T000000Z
+ unity-invited-to-spie-photonics-west-2027?lang=en\n\nLast checked: 2026-12
+ -01
+LAST-MODIFIED:20261201T000000Z
 LOCATION:Moscone Center\, San Francisco
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Confirmed] MWC Barcelona 2027
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270305
-DTSTAMP:20261110T114926Z
-UID:mwc-barcelona-2027@headwear-calendar
-SEQUENCE:0
-CATEGORIES:Event
-DESCRIPTION:Status: Confirmed\nType: event\n\nDates per GSMA.\n\nSources:
- \n- https://www.gsma.com/get-involved/gsma-membership/gsma_events/gsma-mem
- bership-at-mwc-barcelona-2027/\n\nLast checked: 2026-11-09
-LAST-MODIFIED:20261109T000000Z
-LOCATION:Fira Gran Via\, Barcelona
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[TBA] Google I/O 2027 (May\, dates not announced)
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
-DTSTAMP:20261110T114926Z
-UID:google-io-2027@headwear-calendar
-SEQUENCE:0
-CATEGORIES:Event
-DESCRIPTION:Status: TBA\nType: event\n\nPlaceholder on the 1st of the expe
- cted month. Google has not announced 2027 dates\; the 2026 edition ran 19 
- to 20 May and its dates were announced in February.\n\nSources:\n- https:/
- /www.opencurious.com/tech-events/google-io-2027\n- https://www.iphoneincan
- ada.ca/2026/02/17/google-i-o-2026-dates-announced-for-may-gemini-to-androi
- d-and-more/\n\nLast checked: 2026-11-09
-LAST-MODIFIED:20261109T000000Z
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[TBA] Apple WWDC 2027 (June\, dates not announced)
-DTSTART;VALUE=DATE:20270601
-DTEND;VALUE=DATE:20270602
-DTSTAMP:20261110T114926Z
-UID:wwdc-2027@headwear-calendar
-SEQUENCE:0
-CATEGORIES:Event
-DESCRIPTION:Status: TBA\nType: event\n\nPlaceholder on the 1st of the expe
- cted month. Apple has not announced 2027 dates\; WWDC 2026 ran 8 to 12 Jun
- e. Bloomberg's Mark Gurman reported (July 2026) that Apple plans to unveil
-  its first smart glasses (N50) at WWDC 2027\, with release by end of 2027.
-  Rumour\, not confirmed by Apple.\n\nSources:\n- https://us.smartprix.com/
- bytes/apple-confirms-wwdc-2026-dates-june-8-12-keynote-on-june-8/\n- https
- ://roadtovr.com/apples-smart-glasses-unveil-wwdc-2027-release-date/\n\nLas
- t checked: 2026-11-09
-LAST-MODIFIED:20261109T000000Z
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Confirmed] AWE USA 2027
-DTSTART;VALUE=DATE:20270614
-DTEND;VALUE=DATE:20270618
-DTSTAMP:20261110T114926Z
-UID:awe-usa-2027@headwear-calendar
-SEQUENCE:0
-CATEGORIES:Event
-DESCRIPTION:Status: Confirmed\nType: event\n\nDates per AWE's own site.\n
- \nSources:\n- https://www.awexr.com/usa-2027\n\nLast checked: 2026-11-09
-LAST-MODIFIED:20261109T000000Z
-LOCATION:Long Beach\, California
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[Expected] IFA Berlin 2027
-DTSTART;VALUE=DATE:20270903
-DTEND;VALUE=DATE:20270908
-DTSTAMP:20261110T114926Z
-UID:ifa-2027@headwear-calendar
-SEQUENCE:0
-CATEGORIES:Event
-DESCRIPTION:Status: Expected\nType: event\n\nDates from visitBerlin's even
- t listing\, which also refers to 'IFA 2026' in one place. Needs checking a
- gainst ifa-berlin.com before relying on it.\n\nSources:\n- https://www.vis
- itberlin.de/en/event/ifa-2027-innovation-all\n\nLast checked: 2026-11-09
-LAST-MODIFIED:20261109T000000Z
-LOCATION:Messe Berlin
-TRANSP:TRANSPARENT
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[TBA] Meta Connect 2027 (September\, dates not announced)
-DTSTART;VALUE=DATE:20270901
-DTEND;VALUE=DATE:20270902
-DTSTAMP:20261110T114926Z
-UID:meta-connect-2027@headwear-calendar
-SEQUENCE:0
-CATEGORIES:Event
-DESCRIPTION:Status: TBA\nType: event\n\nPlaceholder on the 1st of the expe
- cted month. Meta has not announced 2027 dates\; Connect 2026 ran 23 to 24 
- September.\n\nSources:\n- https://roadtovr.com/meta-connect-2026-date-anno
- uncement/\n\nLast checked: 2026-11-09
-LAST-MODIFIED:20261109T000000Z
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -207,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:[Confirmed] GDC Festival of Gaming 2027
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270306
-DTSTAMP:20261110T114926Z
+DTSTAMP:20261201T094017Z
 UID:gdc-2027@headwear-calendar
 SEQUENCE:0
 CATEGORIES:Event
@@ -216,9 +166,26 @@ DESCRIPTION:Status: Confirmed\nType: event\n\nDates per GDC's registration
  co and others. Overlaps with MWC Barcelona.\n\nSources:\n- https://reg.gdc
  onf.com/SolutionProvidersRequestInfo\n- https://gamedev.net/news/5271-gdc-
  festival-of-gaming-announces-changes-to-2027-event-including-new-business
- \n\nLast checked: 2026-11-10
-LAST-MODIFIED:20261110T000000Z
+ \n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
 LOCATION:San Francisco (Business Hall at Moscone West)
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Confirmed] MWC Barcelona 2027
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+DTSTAMP:20261201T094017Z
+UID:mwc-barcelona-2027@headwear-calendar
+SEQUENCE:0
+CATEGORIES:Event
+DESCRIPTION:Status: Confirmed\nType: event\n\nDates per GSMA.\n\nSources:
+ \n- https://www.gsma.com/get-involved/gsma-membership/gsma_events/gsma-mem
+ bership-at-mwc-barcelona-2027/\n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
+LOCATION:Fira Gran Via\, Barcelona
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -227,16 +194,35 @@ BEGIN:VEVENT
 SUMMARY:[Confirmed] Laval Virtual 2027
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20261110T114926Z
+DTSTAMP:20261201T094017Z
 UID:laval-virtual-2027@headwear-calendar
 SEQUENCE:0
 CATEGORIES:Event
 DESCRIPTION:Status: Confirmed\nType: event\n\nDates per the organiser's si
  te. Europe's largest dedicated XR show\, mostly enterprise and research.\n
  \nSources:\n- https://laval-virtual.com/en/prepare-your-visit\n\nLast chec
- ked: 2026-11-10
-LAST-MODIFIED:20261110T000000Z
+ ked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
 LOCATION:Espace Mayenne\, Laval\, France
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[TBA] Google I/O 2027 (May\, dates not announced)
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+DTSTAMP:20261201T094017Z
+UID:google-io-2027@headwear-calendar
+SEQUENCE:0
+CATEGORIES:Event
+DESCRIPTION:Status: TBA\nType: event\n\nPlaceholder on the 1st of the expe
+ cted month. Google has not announced 2027 dates\; the 2026 edition ran 19 
+ to 20 May and its dates were announced in February.\n\nSources:\n- https:/
+ /www.opencurious.com/tech-events/google-io-2027\n- https://www.iphoneincan
+ ada.ca/2026/02/17/google-i-o-2026-dates-announced-for-may-gemini-to-androi
+ d-and-more/\n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -245,7 +231,7 @@ BEGIN:VEVENT
 SUMMARY:[Expected] COMPUTEX 2027
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270605
-DTSTAMP:20261110T114926Z
+DTSTAMP:20261201T094017Z
 UID:computex-2027@headwear-calendar
 SEQUENCE:0
 CATEGORIES:Event
@@ -255,9 +241,33 @@ DESCRIPTION:Status: Expected\nType: event\n\nDates from a third-party list
  \, Acer and Taiwanese supply-chain firms often show glasses and XR hardwar
  e here.\n\nSources:\n- https://www.opencurious.com/tech-events/computex-20
  27\n- https://www.computextaipei.com.tw/en/index.html\n\nLast checked: 202
- 6-11-10
-LAST-MODIFIED:20261110T000000Z
+ 6-12-01
+LAST-MODIFIED:20261201T000000Z
 LOCATION:Taipei (Nangang\, TWTC\, TICC)
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[TBA] Apple WWDC 2027 (June\, dates not announced)
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+DTSTAMP:20261201T094017Z
+UID:wwdc-2027@headwear-calendar
+SEQUENCE:1
+CATEGORIES:Event
+DESCRIPTION:Status: TBA\nType: event\n\nPlaceholder on the 1st of the expe
+ cted month. Apple has not announced 2027 dates\; WWDC 2026 ran 8 to 12 Jun
+ e. Bloomberg's Mark Gurman reported in July 2026\, and again in his 15 Nov
+  newsletter (as relayed by Deccan Herald)\, that Apple plans to preview it
+ s first smart glasses at WWDC 2027 with a market release in late 2027. Rum
+ our\, not confirmed by Apple.\n\nSources:\n- https://us.smartprix.com/byte
+ s/apple-confirms-wwdc-2026-dates-june-8-12-keynote-on-june-8/\n- https://r
+ oadtovr.com/apples-smart-glasses-unveil-wwdc-2027-release-date/\n- https:/
+ /www.deccanherald.com/technology/artificial-intelligence/apple-to-launch-a
+ i-smart-glasses-with-improved-siri-ai-next-year-4220061\n\nLast checked: 2
+ 026-12-01
+LAST-MODIFIED:20261201T000000Z
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -266,7 +276,7 @@ BEGIN:VEVENT
 SUMMARY:[Confirmed] SID Display Week 2027
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270612
-DTSTAMP:20261110T114926Z
+DTSTAMP:20261201T094017Z
 UID:display-week-2027@headwear-calendar
 SEQUENCE:0
 CATEGORIES:Event
@@ -274,9 +284,25 @@ DESCRIPTION:Status: Confirmed\nType: event\n\nSymposium 8 to 11 June\; exh
  ibition and I-Zone 8 to 10 June\, per SID. The same page also shows 6 to 1
  1 June in one place (probably including short courses). Key event for micr
  odisplays and waveguides.\n\nSources:\n- https://www.displayweek.org/progr
- am/authors-presenters\n\nLast checked: 2026-11-10
-LAST-MODIFIED:20261110T000000Z
+ am/authors-presenters\n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
 LOCATION:San Jose\, California
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Confirmed] AWE USA 2027
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270618
+DTSTAMP:20261201T094017Z
+UID:awe-usa-2027@headwear-calendar
+SEQUENCE:0
+CATEGORIES:Event
+DESCRIPTION:Status: Confirmed\nType: event\n\nDates per AWE's own site.\n
+ \nSources:\n- https://www.awexr.com/usa-2027\n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
+LOCATION:Long Beach\, California
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
@@ -285,16 +311,52 @@ BEGIN:VEVENT
 SUMMARY:[Confirmed] MWC Shanghai 2027
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270626
-DTSTAMP:20261110T114926Z
+DTSTAMP:20261201T094017Z
 UID:mwc-shanghai-2027@headwear-calendar
 SEQUENCE:0
 CATEGORIES:Event
 DESCRIPTION:Status: Confirmed\nType: event\n\nDates per GSMA's MWC Shangha
  i site. Chinese AI glasses vendors and operators often show new devices he
- re.\n\nSources:\n- https://www.mwcshanghai.com/\n\nLast checked: 2026-11-1
- 0
-LAST-MODIFIED:20261110T000000Z
+ re.\n\nSources:\n- https://www.mwcshanghai.com/\n\nLast checked: 2026-12-0
+ 1
+LAST-MODIFIED:20261201T000000Z
 LOCATION:SNIEC\, Shanghai
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[TBA] Meta Connect 2027 (September\, dates not announced)
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+DTSTAMP:20261201T094017Z
+UID:meta-connect-2027@headwear-calendar
+SEQUENCE:0
+CATEGORIES:Event
+DESCRIPTION:Status: TBA\nType: event\n\nPlaceholder on the 1st of the expe
+ cted month. Meta has not announced 2027 dates\; Connect 2026 ran 23 to 24 
+ September.\n\nSources:\n- https://roadtovr.com/meta-connect-2026-date-anno
+ uncement/\n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Confirmed] IFA Berlin 2027
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270908
+DTSTAMP:20261201T094017Z
+UID:ifa-2027@headwear-calendar
+SEQUENCE:1
+CATEGORIES:Event
+DESCRIPTION:Status: Confirmed\nType: event\n\n3 to 7 September 2027 at Mes
+ se Berlin\, per the IFA FAQ (updated 6 Nov 2026)\; visitBerlin's listing m
+ atches. IFA Global Markets (trade only) runs 4 to 6 September at STATION B
+ erlin.\n\nSources:\n- https://www.ifa-berlin.com/faq\n- https://www.visitb
+ erlin.de/en/event/ifa-2027-innovation-all\n\nLast checked: 2026-12-01
+LAST-MODIFIED:20261201T000000Z
+LOCATION:Messe Berlin
 TRANSP:TRANSPARENT
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
 X-MICROSOFT-CDO-BUSYSTATUS:FREE

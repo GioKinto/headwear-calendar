@@ -1,24 +1,39 @@
 {
   "calendar_name": "Headwear events & launches",
-  "last_checked": "2026-11-10",
+  "last_checked": "2026-12-01",
   "items": [
     {
       "id": "samsung-google-intelligent-eyewear-preorders-2026",
       "type": "launch",
-      "status": "Expected",
-      "title": "Samsung/Google Android XR glasses preorders open",
+      "status": "Confirmed",
+      "title": "Samsung/Google Android XR glasses preorders opened",
       "start": "2026-11-12",
       "end": "2026-11-12",
       "location": "",
-      "notes": "Preorders for the Samsung and Google Android XR 'Intelligent Eyewear' (designs with Gentle Monster and Warby Parker) reportedly open 12 Nov. The date comes from Warby Parker's co-CEO on its Q3 earnings call and from Gentle Monster's website; Samsung and Google have not confirmed it. Deliveries have reportedly slipped from November to mid-December. Reports differ on markets: Korean press mentions Korea, the US and other major markets, while Tech Times (citing NewsBytes and GSMArena) says the first rollout covers only the US and South Korea, with Europe, China and Japan excluded. No price announced yet.",
+      "notes": "Preorders for the Samsung and Google Android XR 'Intelligent Eyewear' opened on 12 Nov in the US and South Korea through Warby Parker and Gentle Monster. Warby Parker announced the date in a 12 Nov release, and TalkAndroid reports that Samsung announced release date and pricing the same day; VR.org says Samsung itself did not announce the preorder opening. US prices: Warby Parker from $395, Gentle Monster $449 to $489 (before prescription lenses). Techloy reports Gentle Monster models from 650,000 won in Korea, which I haven't seen confirmed elsewhere. VR.org reports Gentle Monster's first batch sold out in all 16 colourways, with a second preorder round on 27 Nov (citing a Korean report I haven't read). General availability is 10 Dec, listed separately.",
       "sources": [
-        "https://the-gadgeteer.com/2026/11/06/samsung-android-xr-glasses-preorders-november-12/",
-        "https://engadget.com/2309631/googles-eyewear-partners-cant-keep-a-lid-on-its-smart-glasses-plans",
-        "https://en.sedaily.com/finance/2026/11/09/samsungs-first-ai-glasses-open-for-preorder-on-the-12th",
-        "https://www.techtimes.com/articles/329847/20261101/samsung-smart-glasses-slip-december-google-keeps-gemini-conversations-18-months.htm"
+        "https://www.talkandroid.com/534903-samsung-intelligent-eyewear-smart-glasses-preorder-price/",
+        "https://www.techloy.com/samsung-glasses-price-release-date/",
+        "https://vr.org/articles/samsung-android-xr-glasses-preorders-ship-december-14-gentle-monster-warby-parker-2026",
+        "https://the-gadgeteer.com/2026/11/06/samsung-android-xr-glasses-preorders-november-12/"
       ],
-      "updated": "2026-11-10",
-      "sequence": 1
+      "updated": "2026-12-01",
+      "sequence": 2
+    },
+    {
+      "id": "pico-space-pro-launch-event-2026",
+      "type": "launch",
+      "status": "Confirmed",
+      "title": "PICO Space Pro launch event (Beijing, livestreamed)",
+      "start": "2026-12-02",
+      "end": "2026-12-02",
+      "location": "Beijing (online livestream)",
+      "notes": "ByteDance's PICO launch event for the Space Pro (Project Swan) micro-OLED MR headset, 2:30pm Beijing time on 2 Dec (10:30pm Pacific on 1 Dec, 6:30am UK on 2 Dec). Per a pinned notice on PICO's Chinese community forum (25 Nov), as reported by VR.org; a PICO account said features, content, price and offers will be announced at the event. A JD.com store listing reportedly says 'on sale December 2' (seen only via an AR Circle screenshot). PICO's English developer FAQ still says only that it launches globally in 2026, with no hardware release date. A $2,899 reseller listing was withdrawn and is not a confirmed price.",
+      "sources": [
+        "https://vr.org/pico-space-pro"
+      ],
+      "updated": "2026-12-01",
+      "sequence": 0
     },
     {
       "id": "unitedxr-europe-2026",
@@ -32,7 +47,24 @@
       "sources": [
         "https://media-and-learning.eu/subject/ar-vr/xr/unitedxr-europe-2026-7-9-december-brussels/"
       ],
-      "updated": "2026-11-09"
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "samsung-google-intelligent-eyewear-availability-2026",
+      "type": "launch",
+      "status": "Confirmed",
+      "title": "Samsung/Google Android XR glasses general availability (US, Korea)",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "location": "US and South Korea",
+      "notes": "General availability of the Samsung/Google 'Intelligent Eyewear' (Warby Parker and Gentle Monster designs) in the US and South Korea on 10 Dec. Samsung's US release (per TalkAndroid) gives 10 Dec with hands-on demos at seven Samsung Experience Stores in the US and seven stores in Korea; Google's launch post (per VR.org) says they will be available to buy in stores and online that day. Shipping for new preorders runs later: as of 29 Nov, VR.org found US brand-store estimates of 14 Dec at the earliest, with some Gentle Monster colours out to February or late March and Warby Parker's Reid Wide at 18 Jan. Techloy's 'ships 10 Dec' conflicts with this. No date for other markets. Needs a Google account from the US or Korea; compatibility per Samsung covers recent Galaxy S/Z phones, Pixel 7 and later, and iPhone 13 Pro and later.",
+      "sources": [
+        "https://www.talkandroid.com/534903-samsung-intelligent-eyewear-smart-glasses-preorder-price/",
+        "https://vr.org/articles/samsung-android-xr-glasses-preorders-ship-december-14-gentle-monster-warby-parker-2026",
+        "https://www.techloy.com/samsung-glasses-price-release-date/"
+      ],
+      "updated": "2026-12-01",
+      "sequence": 0
     },
     {
       "id": "ces-2027",
@@ -46,7 +78,7 @@
       "sources": [
         "https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio"
       ],
-      "updated": "2026-11-09"
+      "updated": "2026-12-01"
     },
     {
       "id": "spie-ar-vr-mr-2027",
@@ -60,93 +92,7 @@
       "sources": [
         "https://via.tt.se/pressmeddelande/4596753/international-optics-and-photonics-community-invited-to-spie-photonics-west-2027?lang=en"
       ],
-      "updated": "2026-11-09"
-    },
-    {
-      "id": "mwc-barcelona-2027",
-      "type": "event",
-      "status": "Confirmed",
-      "title": "MWC Barcelona 2027",
-      "start": "2027-03-01",
-      "end": "2027-03-04",
-      "location": "Fira Gran Via, Barcelona",
-      "notes": "Dates per GSMA.",
-      "sources": [
-        "https://www.gsma.com/get-involved/gsma-membership/gsma_events/gsma-membership-at-mwc-barcelona-2027/"
-      ],
-      "updated": "2026-11-09"
-    },
-    {
-      "id": "google-io-2027",
-      "type": "event",
-      "status": "TBA",
-      "title": "Google I/O 2027 (May, dates not announced)",
-      "start": "2027-05-01",
-      "end": "2027-05-01",
-      "location": "",
-      "notes": "Placeholder on the 1st of the expected month. Google has not announced 2027 dates; the 2026 edition ran 19 to 20 May and its dates were announced in February.",
-      "sources": [
-        "https://www.opencurious.com/tech-events/google-io-2027",
-        "https://www.iphoneincanada.ca/2026/02/17/google-i-o-2026-dates-announced-for-may-gemini-to-android-and-more/"
-      ],
-      "updated": "2026-11-09"
-    },
-    {
-      "id": "wwdc-2027",
-      "type": "event",
-      "status": "TBA",
-      "title": "Apple WWDC 2027 (June, dates not announced)",
-      "start": "2027-06-01",
-      "end": "2027-06-01",
-      "location": "",
-      "notes": "Placeholder on the 1st of the expected month. Apple has not announced 2027 dates; WWDC 2026 ran 8 to 12 June. Bloomberg's Mark Gurman reported (July 2026) that Apple plans to unveil its first smart glasses (N50) at WWDC 2027, with release by end of 2027. Rumour, not confirmed by Apple.",
-      "sources": [
-        "https://us.smartprix.com/bytes/apple-confirms-wwdc-2026-dates-june-8-12-keynote-on-june-8/",
-        "https://roadtovr.com/apples-smart-glasses-unveil-wwdc-2027-release-date/"
-      ],
-      "updated": "2026-11-09"
-    },
-    {
-      "id": "awe-usa-2027",
-      "type": "event",
-      "status": "Confirmed",
-      "title": "AWE USA 2027",
-      "start": "2027-06-14",
-      "end": "2027-06-17",
-      "location": "Long Beach, California",
-      "notes": "Dates per AWE's own site.",
-      "sources": [
-        "https://www.awexr.com/usa-2027"
-      ],
-      "updated": "2026-11-09"
-    },
-    {
-      "id": "ifa-2027",
-      "type": "event",
-      "status": "Expected",
-      "title": "IFA Berlin 2027",
-      "start": "2027-09-03",
-      "end": "2027-09-07",
-      "location": "Messe Berlin",
-      "notes": "Dates from visitBerlin's event listing, which also refers to 'IFA 2026' in one place. Needs checking against ifa-berlin.com before relying on it.",
-      "sources": [
-        "https://www.visitberlin.de/en/event/ifa-2027-innovation-all"
-      ],
-      "updated": "2026-11-09"
-    },
-    {
-      "id": "meta-connect-2027",
-      "type": "event",
-      "status": "TBA",
-      "title": "Meta Connect 2027 (September, dates not announced)",
-      "start": "2027-09-01",
-      "end": "2027-09-01",
-      "location": "",
-      "notes": "Placeholder on the 1st of the expected month. Meta has not announced 2027 dates; Connect 2026 ran 23 to 24 September.",
-      "sources": [
-        "https://roadtovr.com/meta-connect-2026-date-announcement/"
-      ],
-      "updated": "2026-11-09"
+      "updated": "2026-12-01"
     },
     {
       "id": "gdc-2027",
@@ -161,7 +107,21 @@
         "https://reg.gdconf.com/SolutionProvidersRequestInfo",
         "https://gamedev.net/news/5271-gdc-festival-of-gaming-announces-changes-to-2027-event-including-new-business"
       ],
-      "updated": "2026-11-10"
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "mwc-barcelona-2027",
+      "type": "event",
+      "status": "Confirmed",
+      "title": "MWC Barcelona 2027",
+      "start": "2027-03-01",
+      "end": "2027-03-04",
+      "location": "Fira Gran Via, Barcelona",
+      "notes": "Dates per GSMA.",
+      "sources": [
+        "https://www.gsma.com/get-involved/gsma-membership/gsma_events/gsma-membership-at-mwc-barcelona-2027/"
+      ],
+      "updated": "2026-12-01"
     },
     {
       "id": "laval-virtual-2027",
@@ -175,7 +135,22 @@
       "sources": [
         "https://laval-virtual.com/en/prepare-your-visit"
       ],
-      "updated": "2026-11-10"
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "google-io-2027",
+      "type": "event",
+      "status": "TBA",
+      "title": "Google I/O 2027 (May, dates not announced)",
+      "start": "2027-05-01",
+      "end": "2027-05-01",
+      "location": "",
+      "notes": "Placeholder on the 1st of the expected month. Google has not announced 2027 dates; the 2026 edition ran 19 to 20 May and its dates were announced in February.",
+      "sources": [
+        "https://www.opencurious.com/tech-events/google-io-2027",
+        "https://www.iphoneincanada.ca/2026/02/17/google-i-o-2026-dates-announced-for-may-gemini-to-android-and-more/"
+      ],
+      "updated": "2026-12-01"
     },
     {
       "id": "computex-2027",
@@ -190,7 +165,24 @@
         "https://www.opencurious.com/tech-events/computex-2027",
         "https://www.computextaipei.com.tw/en/index.html"
       ],
-      "updated": "2026-11-10"
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "wwdc-2027",
+      "type": "event",
+      "status": "TBA",
+      "title": "Apple WWDC 2027 (June, dates not announced)",
+      "start": "2027-06-01",
+      "end": "2027-06-01",
+      "location": "",
+      "notes": "Placeholder on the 1st of the expected month. Apple has not announced 2027 dates; WWDC 2026 ran 8 to 12 June. Bloomberg's Mark Gurman reported in July 2026, and again in his 15 Nov newsletter (as relayed by Deccan Herald), that Apple plans to preview its first smart glasses at WWDC 2027 with a market release in late 2027. Rumour, not confirmed by Apple.",
+      "sources": [
+        "https://us.smartprix.com/bytes/apple-confirms-wwdc-2026-dates-june-8-12-keynote-on-june-8/",
+        "https://roadtovr.com/apples-smart-glasses-unveil-wwdc-2027-release-date/",
+        "https://www.deccanherald.com/technology/artificial-intelligence/apple-to-launch-ai-smart-glasses-with-improved-siri-ai-next-year-4220061"
+      ],
+      "updated": "2026-12-01",
+      "sequence": 1
     },
     {
       "id": "display-week-2027",
@@ -204,7 +196,21 @@
       "sources": [
         "https://www.displayweek.org/program/authors-presenters"
       ],
-      "updated": "2026-11-10"
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "awe-usa-2027",
+      "type": "event",
+      "status": "Confirmed",
+      "title": "AWE USA 2027",
+      "start": "2027-06-14",
+      "end": "2027-06-17",
+      "location": "Long Beach, California",
+      "notes": "Dates per AWE's own site.",
+      "sources": [
+        "https://www.awexr.com/usa-2027"
+      ],
+      "updated": "2026-12-01"
     },
     {
       "id": "mwc-shanghai-2027",
@@ -218,7 +224,37 @@
       "sources": [
         "https://www.mwcshanghai.com/"
       ],
-      "updated": "2026-11-10"
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "meta-connect-2027",
+      "type": "event",
+      "status": "TBA",
+      "title": "Meta Connect 2027 (September, dates not announced)",
+      "start": "2027-09-01",
+      "end": "2027-09-01",
+      "location": "",
+      "notes": "Placeholder on the 1st of the expected month. Meta has not announced 2027 dates; Connect 2026 ran 23 to 24 September.",
+      "sources": [
+        "https://roadtovr.com/meta-connect-2026-date-announcement/"
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "ifa-2027",
+      "type": "event",
+      "status": "Confirmed",
+      "title": "IFA Berlin 2027",
+      "start": "2027-09-03",
+      "end": "2027-09-07",
+      "location": "Messe Berlin",
+      "notes": "3 to 7 September 2027 at Messe Berlin, per the IFA FAQ (updated 6 Nov 2026); visitBerlin's listing matches. IFA Global Markets (trade only) runs 4 to 6 September at STATION Berlin.",
+      "sources": [
+        "https://www.ifa-berlin.com/faq",
+        "https://www.visitberlin.de/en/event/ifa-2027-innovation-all"
+      ],
+      "updated": "2026-12-01",
+      "sequence": 1
     }
   ]
 }

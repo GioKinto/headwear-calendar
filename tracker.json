@@ -2,18 +2,6 @@
   "note": "Launches and events known only to a month, season or year. These stay out of the calendar until a specific date is announced.",
   "items": [
     {
-      "name": "Samsung/Google Android XR glasses: first deliveries",
-      "status": "Expected",
-      "window": "Mid-December 2026 (slipped from November)",
-      "detail": "Warby Parker's co-CEO said first pairs reach customers in mid-December. Tech Times (citing NewsBytes and GSMArena) reports a six-week slip from the November window Samsung gave The Korea Herald, with the first rollout limited to the US and South Korea. Exact ship day not named; no price yet.",
-      "sources": [
-        "https://the-gadgeteer.com/2026/11/06/samsung-android-xr-glasses-preorders-november-12/",
-        "https://en.sedaily.com/finance/2026/11/09/samsungs-first-ai-glasses-open-for-preorder-on-the-12th",
-        "https://www.techtimes.com/articles/329847/20261101/samsung-smart-glasses-slip-december-google-keeps-gemini-conversations-18-months.htm"
-      ],
-      "kind": "launch"
-    },
-    {
       "name": "XREAL Aura (Android XR): shipping and wider retail",
       "status": "Confirmed",
       "window": "Ships from mid-November 2026; launch pricing ends December 2026; wider retail in 2027",
@@ -27,18 +15,21 @@
       "name": "Snap Specs: shipping",
       "status": "Confirmed",
       "window": "'Later this fall' (2026), US, UK and France",
-      "detail": "$2,195, preorders open with a $200 refundable deposit; EE is the UK carrier partner. Per Snap's 16 Sept 2026 announcement. Needs checking whether shipping has started.",
+      "detail": "$2,195, preorders open in the US, UK and France with a $200 refundable deposit ($2,395 bundle with Connected Case); EE is the UK carrier partner. Snap's September wording was that shipping is expected to begin 'later this fall'. No Snap confirmation that shipping has started: VR.org (23 Oct) and Oxivue (31 Oct) found none. A smartwearables.io piece (1 Oct) claims shipping began, but cites no Snap source. Still needs checking.",
       "sources": [
-        "https://investor.snap.com/news/news-details/2026/SPECS-Make-Computing-More-Human-with-New-Experiences-Partnerships-and-SPECS-Intelligence/default.aspx"
+        "https://investor.snap.com/news/news-details/2026/SPECS-Make-Computing-More-Human-with-New-Experiences-Partnerships-and-SPECS-Intelligence/default.aspx",
+        "https://vr.org/articles/snap-specs-robert-downey-jr-honorary-cceo-world-series-no-ship-date-2026",
+        "https://oxivue.com/guides/snap-specs-2026"
       ],
       "kind": "launch"
     },
     {
       "name": "Meta VR Glasses (Project Phoenix)",
       "status": "Confirmed",
-      "window": "Spring 2027 (US price only so far)",
-      "detail": "Announced at Connect 2026 at $1,299.99; glasses plus a compute puck; no preorders yet and no UK/EU pricing.",
+      "window": "Spring 2027 (US page); 'early 2027' on UK, Canada, Australia, Germany and Japan pages",
+      "detail": "Announced at Connect 2026 at $1,299.99 (US); glasses plus a compute puck. No preorder date and no non-US prices. Meta's US page says spring 2027 while several other regional pages say early 2027, per VR.org (updated 26 Nov). Road to VR reports a 25-region launch list including the UK and major EU markets, not confirmed by Meta. Meta told TechRadar that Zenni prescription inserts will be under $100 a pair.",
       "sources": [
+        "https://vr.org/meta-vr-glasses",
         "https://vr.org/meta-connect-2026"
       ],
       "kind": "launch"
@@ -66,11 +57,13 @@
     {
       "name": "Apple smart glasses (N50)",
       "status": "Rumoured",
-      "window": "Unveil at WWDC 2027, release by end of 2027",
-      "detail": "Bloomberg's Mark Gurman (July 2026) reported an unveil at WWDC 2027 with release by end of 2027; the original plan was a late-2026 reveal. Ming-Chi Kuo (June 2026) also expects the AI glasses to ship in 2027, with display AR glasses not before 2029. Not confirmed by Apple.",
+      "window": "Preview at WWDC 2027, release late 2027",
+      "detail": "Bloomberg's Mark Gurman (July 2026, repeated in his 15 Nov newsletter per Deccan Herald) reports a WWDC 2027 preview and late-2027 release: no display, camera-equipped, relying on the iPhone with no separate app store, improved on-device Siri, magnetic charging. Ming-Chi Kuo (June 2026) also expects 2027, with display AR glasses not before 2029. A Digitimes report (16 Nov) also points to late 2027, but I couldn't load it. Not confirmed by Apple.",
       "sources": [
+        "https://www.deccanherald.com/technology/artificial-intelligence/apple-to-launch-ai-smart-glasses-with-improved-siri-ai-next-year-4220061",
         "https://roadtovr.com/apples-smart-glasses-unveil-wwdc-2027-release-date/",
-        "https://www.macrumors.com/2026/06/03/kuo-vision-pro-successors-nixed/"
+        "https://www.macrumors.com/2026/06/03/kuo-vision-pro-successors-nixed/",
+        "https://www.digitimes.com/news/a20261116PD230/apple-launch-2027-siri-iphone.html"
       ],
       "kind": "launch"
     },
@@ -78,18 +71,19 @@
       "name": "Amazon consumer HUD glasses",
       "status": "Rumoured",
       "window": "Late 2026 or early 2027",
-      "detail": "Per The Information (Sept 2025). Old report; needs a fresh source.",
+      "detail": "'Jayhawk', with a monocular full-colour display, per The Information (Sept 2025), via Road to VR. No fresh reporting found in the December 2026 check, so the late-2026 window now looks stale.",
       "sources": [
-        "https://www.uploadvr.com/amazon-reportedly-working-on-echo-hud-glasses/"
+        "https://roadtovr.com/amazon-jayhawk-smart-glasses-report-meta-hypernova-celeste/"
       ],
       "kind": "launch"
     },
     {
       "name": "Samsung Galaxy Unpacked (early 2027)",
       "status": "TBA",
-      "window": "Late January or early February 2027 expected; not announced",
-      "detail": "Trackers expect Samsung to return to its usual early-year slot after the S26 event slipped to 25 Feb 2026. Worth watching for Galaxy glasses and Android XR news.",
+      "window": "January or February 2027 expected; not announced",
+      "detail": "No Samsung announcement yet. PhoneArena (updated 24 Nov) expects the Galaxy S27 Unpacked in January, February at the latest. Worth watching for Galaxy glasses and Android XR news.",
       "sources": [
+        "https://www.phonearena.com/galaxy-s27-release-date-price-features-news",
         "https://the-gadgeteer.com/2026/05/29/samsung-galaxy-s27-rumors-release-date/"
       ],
       "kind": "event"
@@ -98,19 +92,20 @@
       "kind": "launch",
       "name": "PICO Space Pro (Project Swan)",
       "status": "Expected",
-      "window": "Q4 2026 in China; global 'late 2026'",
-      "detail": "ByteDance's high-end micro-OLED MR headset. The 2 Sept Beijing launch event was cancelled on 24 Aug and moved to Q4 2026; no new date or price yet (unconfirmed reports suggest $1,500 to $2,000). UK/Europe availability unclear.",
+      "window": "Launch event 2 Dec 2026 (China); global release date not announced",
+      "detail": "Launch event now set for 2 Dec in Beijing (in the calendar). PICO's developer FAQ, checked by VR.org on 29 Nov, says it launches globally in 2026 but gives no hardware release date; US reseller Knoxlabs said in October that release is targeted for December 2026. No price yet; UK/Europe availability unclear. Revisit after the event.",
       "sources": [
-        "https://sightfront.com/pico-space-pro-project-swan/"
+        "https://vr.org/pico-space-pro"
       ]
     },
     {
       "kind": "launch",
       "name": "Meta Muse Charm",
       "status": "Confirmed",
-      "window": "More details promised 'later this year' (2026)",
-      "detail": "Keychain-style device for Meta's Muse AI agent (display, speakers, mics), announced at Connect 2026. Adjacent to glasses rather than eyewear. No price or date yet.",
+      "window": "'In time for the holidays' (2026), per Meta; no date",
+      "detail": "Keychain-style device for Meta's Muse AI agent, announced at Connect 2026. The Information reports a $300 price with up to 12 months of free Verizon 5G (via Engadget, 19 Nov; Meta did not comment). Adjacent to glasses rather than eyewear.",
       "sources": [
+        "https://www.engadget.com/2322541/metas-muse-charm-will-reportedly-cost-300-and-come-with-free-verizon-5g/",
         "https://www.engadget.com/2267230/everything-announced-at-meta-connect-2026/"
       ]
     },
@@ -228,9 +223,10 @@
       "kind": "event",
       "name": "AWE Asia 2027",
       "status": "TBA",
-      "window": "Not announced",
-      "detail": "The 2026 edition ran 2 to 4 February in Singapore. A third-party listing shows Shanghai in July 2027, but it looks unreliable.",
+      "window": "Possibly Shanghai, 14 to 18 July 2027 (third-party listing only)",
+      "detail": "The 2026 edition ran 2 to 4 February in Singapore. Showsbee lists AWE Asia 2027 in Shanghai on 14 to 18 July, co-run with Linkloud, but its own metadata gives a different end date and aweasia.com hasn't been checked. Not in the calendar until the organiser confirms.",
       "sources": [
+        "https://www.showsbee.com/fairs/98550-AWE-Asia-2027.html",
         "https://technode.global/prnasia/augmented-world-expo-asia-2026-announces-agenda/"
       ]
     },
@@ -239,9 +235,39 @@
       "name": "EssilorLuxottica full-year 2026 results",
       "status": "TBA",
       "window": "Early 2027; date not yet on its financial calendar",
-      "detail": "Useful read-across on Ray-Ban Meta and Oakley Meta sales. Add to the calendar once the date is published.",
+      "detail": "Useful read-across on Ray-Ban Meta and Oakley Meta sales. Date still not visible on the financial calendar or MarketScreener as of 1 Dec; FY2025 results came on 11 Feb 2026, for reference only.",
       "sources": [
         "https://www.essilorluxottica.com/en/investors/financial-calendar"
+      ]
+    },
+    {
+      "kind": "launch",
+      "name": "Xiaomi second-generation AI glasses (incl. first display model)",
+      "status": "Rumoured",
+      "window": "Mid-December 2026 (reported)",
+      "detail": "Reported to launch alongside the Xiaomi 18 in mid-December, with sales the same day; lineup said to include a display model, a first for Xiaomi. Source is an AI-written aggregator (Asia Daily, 30 Nov) citing an unnamed 27 Nov report; Xiaomi has not confirmed. Needs a better source.",
+      "sources": [
+        "https://asiadaily.org/news/21918/"
+      ]
+    },
+    {
+      "kind": "launch",
+      "name": "SAFIENCE VIORA on-device AI glasses",
+      "status": "Expected",
+      "window": "H1 2027 (company target)",
+      "detail": "Korean start-up (Fast.B member) says VIORA won CES 2027 Innovation Awards in two categories and targets a first-half 2027 launch, per The Elec (11 Nov). Still in development; no price. Likely shown at CES.",
+      "sources": [
+        "https://www.thelec.net/news/articleView.html?idxno=15471"
+      ]
+    },
+    {
+      "kind": "launch",
+      "name": "Valve Steam Frame: order queue",
+      "status": "Confirmed",
+      "window": "Order emails 'by December or in 2027' for reservation holders",
+      "detail": "Launched 14 Sept 2026 at $1,059 (256GB) and $1,299 (1TB). Valve told reservation holders on 9 Oct their order email would come by December or in 2027; no update since, per VR.org (20 Nov). Waitlist undated.",
+      "sources": [
+        "https://vr.org/steam-frame-release-date"
       ]
     }
   ],
@@ -253,6 +279,10 @@
     {
       "date": "2026-11-10",
       "entry": "Wider sweep. Added five dated events (GDC, Laval Virtual, COMPUTEX, Display Week, MWC Shanghai), nine launch or IPO items (PICO Space Pro, Meta Muse Charm, Nothing glasses, Samsung Haean, Meta Quest 4, Meta AR glasses, Apple Vision Pro successor, XREAL and Rokid IPOs) and six events still awaiting dates. Samsung/Google glasses: deliveries reportedly slipped to mid-December, US and Korea first. Apple glasses: added Kuo's view."
+    },
+    {
+      "date": "2026-12-01",
+      "entry": "Monthly refresh. Added two calendar items: PICO Space Pro launch event (2 Dec, Beijing) and Samsung/Google Android XR glasses general availability (10 Dec). Samsung/Google preorder item now Confirmed with US prices. IFA 2027 now Confirmed (3 to 7 Sept) from the IFA site. Apple glasses: Gurman's 15 Nov newsletter repeats WWDC 2027 preview, late-2027 release. Tracker: removed the Samsung deliveries item (now in the calendar); added Xiaomi second-gen glasses (rumoured mid-December), SAFIENCE VIORA (H1 2027) and the Steam Frame order queue; updated PICO, Snap Specs (shipping still unconfirmed), Meta VR Glasses, Muse Charm ($300 reported), Amazon, Galaxy Unpacked, AWE Asia and EssilorLuxottica. No past events old enough to remove."
     }
   ]
 }
